@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f5fb">
+<title>Collaboration Access UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>COLLABORATION ACCESS<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="comparison">
+    <article class="demo-column">
+      <h2>BASIC<br>COLLABORATION ACCESS</h2>
+      <div class="access-card basic-card">
+        <div class="card-header">
+          <div><h3>Team Access</h3><p>Manage your project members and permissions</p></div>
+          <button class="close-btn" type="button" aria-label="Close basic dialog">×</button>
+        </div>
+        <form class="invite-form" id="basicInviteForm">
+          <label class="email-field"><span aria-hidden="true">✉</span><input id="basicEmail" type="email" placeholder="Search people or enter email..." required></label>
+          <select id="basicPermission" aria-label="Permission"><option>Can edit</option><option>Can view</option><option>Owner</option></select>
+          <button class="add-btn basic-add" type="submit">Add people</button>
+        </form>
+        <div class="section-label">General access</div>
+        <div class="basic-access-options">
+          <label class="radio-option"><input type="radio" name="basic-access" value="team" checked><span><b>Team members</b><small>Everyone on your team can access</small></span></label>
+          <label class="radio-option"><input type="radio" name="basic-access" value="private"><span><b>Private link</b><small>Only people with the link can access</small></span></label>
+        </div>
+        <div class="people-heading"><b>People with access</b><span class="people-count" id="basicCount">3</span></div>
+        <div class="people-list" id="basicPeople">
+          <div class="person-row"><span class="avatar blue">A</span><span class="person-info"><b>Alex Morgan</b><small>alex@pixelcraft.co</small></span><select aria-label="Alex permission"><option>Can edit</option><option>Can view</option></select><button class="remove-btn" aria-label="Remove Alex">×</button></div>
+          <div class="person-row"><span class="avatar purple">S</span><span class="person-info"><b>Sophie Lee</b><small>sophie@pixelcraft.co</small></span><select aria-label="Sophie permission"><option>Can view</option><option>Can edit</option></select><button class="remove-btn" aria-label="Remove Sophie">×</button></div>
+          <div class="person-row"><span class="avatar green">D</span><span class="person-info"><b>Daniel Kim</b><small>daniel@pixelcraft.co</small></span><span class="owner-label">Owner</span><span></span></div>
+        </div>
+        <div class="copy-row"><span class="link-icon">↗</span><input readonly value="https://workspace.io/project/8px4kl" aria-label="Share link"><button class="copy-btn" data-copy="https://workspace.io/project/8px4kl">◉ &nbsp;Copy link</button></div>
+      </div>
+    </article>
+
+    <article class="demo-column">
+      <h2>PREMIUM<br>COLLABORATION ACCESS</h2>
+      <div class="access-card premium-card">
+        <div class="card-header">
+          <div class="premium-icon">♟</div>
+          <div class="header-copy"><h3>Team Access</h3><p>Manage your project members and permissions</p></div>
+          <button class="close-btn" type="button" aria-label="Close premium dialog">×</button>
+        </div>
+        <form class="invite-form premium-invite" id="premiumInviteForm">
+          <label class="email-field premium-input"><span aria-hidden="true">✉</span><input id="premiumEmail" type="email" placeholder="Search people or enter email..." required></label>
+          <div class="custom-select">
+            <select id="premiumPermission" aria-label="Permission"><option>Can edit</option><option>Can view</option><option>Owner</option></select>
+          </div>
+          <button class="add-btn premium-add" type="submit">♟ &nbsp; Add people</button>
+        </form>
+        <div class="section-label premium-label"><span>◉</span> General access</div>
+        <div class="premium-access">
+          <label class="premium-access-card active">
+            <input type="radio" name="premium-access" value="team" checked>
+            <span class="access-symbol">♟</span><span class="access-text"><b>Team members</b><small>Everyone on your team can access</small></span><span class="selected-check">✓</span>
+          </label>
+          <label class="premium-access-card">
+            <input type="radio" name="premium-access" value="private">
+            <span class="access-symbol">♙</span><span class="access-text"><b>Private link</b><small>Only people with the link can access</small></span><span class="selected-check">✓</span>
+          </label>
+        </div>
+        <div class="people-heading premium-people-heading"><b><span>♧</span> People with access</b><span class="people-count" id="premiumCount">3</span></div>
+        <div class="people-list premium-people" id="premiumPeople">
+          <div class="person-row"><span class="avatar blue">AM</span><span class="person-info"><b>Alex Morgan</b><small>alex@pixelcraft.co</small></span><select aria-label="Alex permission"><option>Can edit</option><option>Can view</option></select><button class="remove-btn" aria-label="Remove Alex">▢</button></div>
+          <div class="person-row"><span class="avatar purple">SL</span><span class="person-info"><b>Sophie Lee</b><small>sophie@pixelcraft.co</small></span><select aria-label="Sophie permission"><option>Can view</option><option>Can edit</option></select><button class="remove-btn" aria-label="Remove Sophie">▢</button></div>
+          <div class="person-row"><span class="avatar teal">DK</span><span class="person-info"><b>Daniel Kim</b><small>daniel@pixelcraft.co</small></span><span class="owner-label">Owner ♛</span><span></span></div>
+        </div>
+        <div class="copy-row premium-copy-row"><span class="link-icon">↗</span><input readonly value="https://workspace.io/project/8px4kl" aria-label="Share link"><button class="copy-btn premium-copy" data-copy="https://workspace.io/project/8px4kl">◉ &nbsp;Copy link</button></div>
+      </div>
+    </article>
+  </section>
+  <p class="follow">FOLLOW FOR MORE UI INSPIRATION</p>
+  <footer>COLLABORATION ACCESS · BASIC VS PREMIUM</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
